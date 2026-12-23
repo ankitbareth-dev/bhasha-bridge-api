@@ -1,23 +1,70 @@
-# bhashabridge---api
+# BhashaBridge API
 
-To install dependencies:
+Backend service for the BhashaBridge application, built with **Bun** and **TypeScript**.
+
+## Prerequisites
+
+- [Bun](https://bun.com) v1.5.0 or later
+
+## Installation
+
+Install project dependencies:
 
 ```bash
 bun install
 ```
 
-To run:
+## Environment Configuration
 
-```bash
-bun run index.ts
+Create a `.env` file in the project root and configure the required environment variables.
+
+```env
+PORT=4000
+NODE_ENV=development
 ```
 
-To type check:
+Refer to `.env.example` for the environment variable template.
+
+## Available Scripts
+
+### Development
+
+Start the server with hot reload:
 
 ```bash
-bun check
+bun run dev
 ```
 
-Run `bun lint` to find problems in the code and `bun fmt` to format it.
+### Type Checking
 
-This project was created using `bun init` in bun v1.5.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Check TypeScript errors:
+
+```bash
+bun run typecheck
+```
+
+### Build
+
+Create the production build:
+
+```bash
+bun run build
+```
+
+### Production
+
+Run the production build:
+
+```bash
+bun run start
+```
+
+## Tech Stack
+
+- Bun — JavaScript runtime and package manager
+- TypeScript — Programming language
+- ESM — Module system
+
+## Project Status
+
+Initial backend setup and server configuration.
