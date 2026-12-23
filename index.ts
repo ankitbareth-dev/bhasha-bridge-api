@@ -1,12 +1,13 @@
 import { env } from "./src/config/env";
+import { app } from "./src/app";
 import { handleError } from "./src/utils/error-handler";
 
 Bun.serve({
   port: env.PORT,
 
-  async fetch() {
+  async fetch(request) {
     try {
-      return new Response("BhashaBridge API is running!");
+      return await app.fetch(request);
     } catch (error) {
       return handleError(error);
     }
