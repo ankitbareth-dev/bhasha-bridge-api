@@ -1,12 +1,11 @@
-
-const PORT = Number(process.env.PORT) || 5000;
+import { env } from "./src/config/env";
 
 Bun.serve({
-  port: PORT,
+  port: env.PORT,
 
   fetch() {
-    return new Response("BhashaBridge API is running/");
+    return new Response("BhashaBridge API is running!");
   },
 });
 
-console.log(`Server running at http://localhost:${PORT}`);
+console.log(`Server running on port ${env.PORT}`);
