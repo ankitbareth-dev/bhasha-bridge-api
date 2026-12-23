@@ -12,6 +12,8 @@ const envSchema = z.object({
     .min(1)
     .max(65535)
     .default(4000),
+
+  MONGODB_URI: z.string().min(1, "MONGODB_URI is required"),
 });
 
 const parsedEnv = envSchema.safeParse(process.env);

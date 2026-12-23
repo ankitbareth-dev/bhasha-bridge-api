@@ -7,5 +7,11 @@ export interface RegisterUserInput {
 }
 
 export async function registerUser(input: RegisterUserInput) {
-  return await createUser(input);
+  const passwordHash = await Bun.password.hash(input.password);
+
+  return await createUser({
+    name: input.name,
+    email: input.email.trim().toLowerCase(),
+    passwordHash,
+  });
 }

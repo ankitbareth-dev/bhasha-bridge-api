@@ -21,6 +21,7 @@ Create a `.env` file in the project root and configure the required environment 
 ```env
 PORT=4000
 NODE_ENV=development
+MONGODB_URI=mongodb://127.0.0.1:27017/bhashabridge
 ```
 
 Refer to `.env.example` for the environment variable template.
